@@ -1,6 +1,6 @@
 ---
 sidebar_position: 1
-title: "MBA Study Materials | Dasha's IMBA Notes"
+title: "MBA Study Materials"
 description: "Comprehensive MBA study materials covering Finance, Management, Marketing, Operations & more. Free business education resources from International MBA program."
 keywords: ["MBA", "business education", "finance", "management", "marketing", "operations", "study materials", "business school", "MBA notes"]
 ---
