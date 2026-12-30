@@ -53,8 +53,7 @@ function SimpleFeatures() {
 export default function Home(): ReactNode {
   return (
     <Layout
-      title="Dasha's IMBA Notes"
-      description="Comprehensive study materials and insights from International MBA program">
+      description="MBA study notes: Finance, Strategy, Marketing, Operations, Negotiations & Game Theory. Free, well-structured lecture notes.">
       <HomepageHeader />
       <main>
         <SimpleFeatures />

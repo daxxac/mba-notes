@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: "IMBA Notes | MBA Study Materials & Business Education",
+  title: "Dasha's IMBA Notes",
   tagline: 'Comprehensive MBA study materials: Finance, Management, Marketing, Operations & more. Free business education resources.',
   favicon: 'img/favicon.ico',
 
@@ -76,21 +76,28 @@ const config: Config = {
       tagName: 'meta',
       attributes: {
         property: 'og:site_name',
-        content: "IMBA Notes",
+        content: "Dasha's IMBA Notes",
       },
     },
     {
       tagName: 'meta',
       attributes: {
-        property: 'og:locale',
-        content: 'en_US',
+        property: 'og:image:width',
+        content: '1200',
       },
     },
     {
       tagName: 'meta',
       attributes: {
-        name: 'twitter:card',
-        content: 'summary_large_image',
+        property: 'og:image:height',
+        content: '630',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        property: 'og:image:alt',
+        content: "Dasha's IMBA Notes — MBA study materials",
       },
     },
     {
@@ -98,13 +105,6 @@ const config: Config = {
       attributes: {
         name: 'twitter:creator',
         content: '@daxxac',
-      },
-    },
-    {
-      tagName: 'link',
-      attributes: {
-        rel: 'canonical',
-        href: 'https://mba.daxxac.dev',
       },
     },
   ],
@@ -175,8 +175,8 @@ const config: Config = {
   ],
 
   themeConfig: {
-    // Replace with your project's social card
-    image: 'img/docusaurus-social-card.jpg',
+    // Social card shown in link previews (messengers, social networks)
+    image: 'img/social-card.png',
     metadata: [
       {
         name: 'google-site-verification',
